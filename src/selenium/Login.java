@@ -1,0 +1,19 @@
+package selenium;
+
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.edge.EdgeDriver;
+
+public class Login {
+
+	public static void main(String[] args) {
+		WebDriver driver= new EdgeDriver();
+		driver.get("https://demo.guru99.com/V4/index.php");
+		
+		
+		
+		
+		
+
+	}
+
+}
